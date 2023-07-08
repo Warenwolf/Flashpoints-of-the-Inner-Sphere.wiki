@@ -12,5 +12,5 @@ If you don't care about consistency of  the story line - indeed you can:
 * Typically the first one is for start date and the second one for the end date
 * Change those to the date which suits you 
 
-### Can this flashpoint be implemented in mod X,Y,Z or in vanilla game?
-Theoretically yes but with some modifications to mechs employed in the game (Vulcan mech is not available in the vanilla version of the game) and provided contract structure used in the mod X, Y, Z is same as in the vanilla game.
+### Can this flashpoint be implemented in mod X,Y,Z or in the vanilla (un-modified) version of the game?
+Theoretically yes but with some work to mechs employed in the game (Vulcan mech is not available in the vanilla version of the game) and provided contract structure used in the mod X, Y, Z is same as in the vanilla game.
