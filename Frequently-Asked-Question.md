@@ -5,8 +5,8 @@ Yes.
 You should be UNLESS you have started the flashpoint and saved the game. Then you would need to go to old save, prior to starting the flashpoint.
 
 ### Can we remove/change the timeline limit(s)?
-*Go to the folder : Mods\BT_Extended_FPLore\flashpoints\
-*Open the file fp_NameOfTheFlashpoint.json (like "fp_smashAndGrab")
-*There are one or several "timeline_XXXX" statements, where XXXX stands for the in-game date (timeline_3030_09_01 stands for 1st of September 3030)
-*Typically the first one is for start date and the second one for the end date
-*Change those to the date which suits you 
+* Go to the folder : Mods\BT_Extended_FPLore\flashpoints\
+* Open the file fp_NameOfTheFlashpoint.json (like "fp_smashAndGrab")
+* There are one or several "timeline_XXXX" statements, where XXXX stands for the in-game date (timeline_3030_09_01 stands for 1st of September 3030)
+* Typically the first one is for start date and the second one for the end date
+* Change those to the date which suits you 
