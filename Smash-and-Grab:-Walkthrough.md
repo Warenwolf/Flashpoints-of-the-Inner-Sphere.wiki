@@ -33,7 +33,7 @@ Rush up the hill and engage (typically) the lone enemy Phoenix Hawk. Your fastes
 
 Meeting engagement. Unless you have been wrecked in the last fight, you can easily win against enemy armor. 
 
-###Bandits of Route 9
+### Bandits of Route 9
 
 This mission's difficulty depends on the state of the mechs you have while engaging the enemy. But tactic wise it is not that complex.
 
