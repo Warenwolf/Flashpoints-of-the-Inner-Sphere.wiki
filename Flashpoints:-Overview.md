@@ -9,10 +9,10 @@ Takes place during the Andurien Crises. After the Andurien-Canopian alliance inv
 and captures the border planet Repulse, Capellans, both citizens and regular forces start with partisan activities, attacking the invaders
 in hit and run attacks. 
 Capellans need to expand the activities behind the enemy lines and this is where you come in.
-
-
-
-
+<br> 
+<br> 
+<br> 
+<br> 
 ## The Meatgrinder
 Date             : March 3031 to May 3032 <br> 
 Place            : Betelgeuse <br> 
