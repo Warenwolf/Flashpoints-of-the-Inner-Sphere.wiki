@@ -8,8 +8,8 @@ For this guide, I am assuming that you are using a Windows OS and that you have 
 * Download file called Flashpoints-of-the-Inner-Sphere-1.X.X.zip (where X represents a version number) to your computer.
 
 * Extract the contents of the compressed archive (zip file) into a folder named Flashpoints-of-the-Inner-Sphere-1.X.X. <br> 
-Within this folder, you will find folders named "BT_Extended_FPLore" and "fp_FLASHPOINTNAME" (where FLASHPOINT name is the name of the individual flashpoint - something like "fp_smashAndGrab").
+Within this folder, you will find various folders named "BT_Extended_FPLore" or "fp_FLASHPOINTNAME" (where FLASHPOINT name is the name of the individual flashpoint - something like "fp_smashAndGrab").
 
-* Copy the these folders into the mods folder located in the same directory where your Battletech game is installed.
+* Copy all these folders into the **Mods** folder located in the same directory where your Battletech game is installed.
 
-* If you are updating your flashpoint you may be prompted to merge or overwrite files, simply accept the prompt to overwrite the files.
+* If you are updating your flashpoints you may be prompted to merge or overwrite files - simply accept the prompt to overwrite the files.
