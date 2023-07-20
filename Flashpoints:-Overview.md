@@ -9,3 +9,14 @@ Takes place during the Andurien Crises. After the Andurien-Canopian alliance inv
 and captures the border planet Repulse, Capellans, both citizens and regular forces start with partisan activities, attacking the invaders
 in hit and run attacks. 
 Capellans need to expand the activities behind the enemy lines and this is where you come in.
+
+
+## The Meatgrinder
+Date             : March 3031 to May 3032 <br> 
+Place            : Betelgeuse <br> 
+Involved parties : Capellan Confederation (employer) VS Duchy of Andurien (opfor) <br> 
+
+Summary: <br> 
+As the war broke out between the Capellan Confederation and the Andurien-Canopian alliance, the strategically vital Betelgeuse II planet was soon invaded by Andurien forces.The fighting turns into stalemate with both sides pouring in reinforcements during the entire battle. 
+After Tooth of Ymir mercenaries landed as reinforcements for Anduriens in February 3031, Capellans scramble to hire mercenary companies to bolster their own numbers.
+You will receive the invite for this flashpoint after you finish the "Smash and Grab" campaign on Repulse. 
