@@ -5,7 +5,7 @@ Yes.
 You should be UNLESS you have started the flashpoint and saved the game. Then you would need to go to old save, prior to starting the flashpoint. However I have not tested all the cases and cannot guarantee that removing the mod will be possible once the flashpoint has been generated on the map. 
 
 ### Can we remove/change the timeline limit(s)?
-If you don't care about consistency of  the story line - indeed you can:
+If you don't care about consistency of  the story line - indeed you can: 
 * Go to the folder : Mods\BT_Extended_FPLore\flashpoints\
 * Open the file fp_NameOfTheFlashpoint.json (like "fp_smashAndGrab")
 * There are one or several "timeline_XXXX" statements, where XXXX stands for the in-game date ("timeline_3030_09_01" stands for 1st of September 3030. Another example is "timeline_3030" that stands for year 3030)
