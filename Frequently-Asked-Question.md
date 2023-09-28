@@ -2,7 +2,7 @@
 Yes.
 
 ### Can I remove this from existing career save?
-You should be UNLESS you have started the flashpoint and saved the game. Then you would need to go to old save, prior to starting the flashpoint.
+You should be UNLESS you have started the flashpoint and saved the game. Then you would need to go to old save, prior to starting the flashpoint. However I have not tested all the cases and cannot guarantee that removing the mod will be possible once the flashpoint has been generated on the map. 
 
 ### Can we remove/change the timeline limit(s)?
 If you don't care about consistency of  the story line - indeed you can:
@@ -13,4 +13,4 @@ If you don't care about consistency of  the story line - indeed you can:
 * Change those to the date which suits you 
 
 ### Can this flashpoint be implemented in mod X,Y,Z or in the vanilla (un-modified) version of the game?
-Theoretically yes but with some work to mechs employed in the game (Vulcan mech is not available in the vanilla version of the game) and provided contract structure used in the mod X, Y, Z is same as in the vanilla game.
+Theoretically yes but with some work to mechs employed in the game (e.g. the Vulcan mech is not available in the vanilla version of the game) and provided contract structure used in the mod X, Y, Z is same as in the vanilla game.
