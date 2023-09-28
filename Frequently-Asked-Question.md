@@ -13,4 +13,4 @@ If you don't care about consistency of  the story line - indeed you can:
 * Change those to the date which suits you 
 
 ### Can this flashpoint be implemented in mod X,Y,Z or in the vanilla (un-modified) version of the game?
-Theoretically yes but with some work to mechs employed in the game (e.g. the Vulcan mech is not available in the vanilla version of the game) and provided contract structure used in the mod X, Y, Z is same as in the vanilla game.
+Theoretically yes but with some work to mechs or factions employed in the game (e.g. the Vulcan mech is not available in the vanilla version of the game and BEX mod adds factions which are not present in the vanilla) and provided contract structure used in the mod X, Y, Z is same as in the vanilla game. 
