@@ -22,3 +22,14 @@ Summary: <br>
 As the war broke out between the Capellan Confederation and the Andurien-Canopian alliance, the strategically vital Betelgeuse II planet was soon invaded by Andurien forces.The fighting turns into stalemate with both sides pouring in reinforcements during the entire battle. 
 After Tooth of Ymir mercenaries landed as reinforcements for Anduriens in February 3031, Capellans scramble to hire mercenary companies to bolster their own numbers.
 You will receive the invite for this flashpoint after you finish the "Smash and Grab" campaign on Repulse. 
+<br> 
+<br> 
+<br> 
+<br> 
+## Requiem for Ronin
+Date             : January 3035 to December 3039 <br> 
+Place            : Al Hillah <br> 
+Involved parties : Free Rasalhague Republic / MIMIR (employer) VS Ronin (opfor) <br> 
+
+Summary: <br> 
+The Ronin War ended with the defeat of those who opposed the Free Rashalgue Republic's bid for independence, but much work remains. In Al Hillah system, a contractor is seeking a short-term contract with a mercenary company skilled in hot drop insertions or as a quick reaction force unit.
