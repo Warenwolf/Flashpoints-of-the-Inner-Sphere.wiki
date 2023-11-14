@@ -1,6 +1,6 @@
 ## Smash and Grab
 
-Date             : September 3030 to August 3031 <br> 
+Available        : September 3030 to August 3031 <br> 
 Place            : Repulse <br> 
 Involved parties : Capellan Confederation (employer) VS Magistracy of Canopus (opfor) <br> 
 
@@ -14,7 +14,7 @@ Capellans need to expand the activities behind the enemy lines and this is where
 <br> 
 <br> 
 ## The Meatgrinder
-Date             : March 3031 to May 3032 <br> 
+Available        : March 3031 to May 3032 <br> 
 Place            : Betelgeuse <br> 
 Involved parties : Capellan Confederation (employer) VS Duchy of Andurien (opfor) <br> 
 
@@ -27,7 +27,7 @@ You will receive the invite for this flashpoint after you finish the "Smash and 
 <br> 
 <br> 
 ## Requiem for Ronin
-Date             : January 3035 to December 3039 <br> 
+Available        : January 3035 to December 3039 <br> 
 Place            : Al Hillah <br> 
 Involved parties : Free Rasalhague Republic / MIMIR (employer) VS Ronin (opfor) <br> 
 
