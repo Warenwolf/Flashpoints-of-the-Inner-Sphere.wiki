@@ -7,10 +7,10 @@ You should be UNLESS you have started the flashpoint and saved the game. Then yo
 ### Can we remove/change the timeline limit(s)?
 If you don't care about consistency of  the story line - indeed you can:
 
-_Removing the timeline limits:_
+_Removing the timeline limits:_ <br>
 Many ways to do it but simplest is to start the game, press the mods button (bottom left in the main menu) and search for BT_Extended_FPLore. Then disable it and restart the game. 
 
-_Changing the dates: _
+_Changing the dates:_ <br>
 * Go to the folder : Mods\BT_Extended_FPLore\flashpoints\
 * Open the file fp_NameOfTheFlashpoint.json (like "fp_smashAndGrab")
 * There are one or several "timeline_XXXX" statements, where XXXX stands for the in-game date ("timeline_3030_09_01" stands for 1st of September 3030. Another example is "timeline_3030" that stands for year 3030)
