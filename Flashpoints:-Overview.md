@@ -33,3 +33,14 @@ Involved parties : Free Rasalhague Republic / MIMIR (employer) VS Ronin (opfor) 
 
 Summary: <br> 
 The Ronin War ended with the defeat of those who opposed the Free Rashalgue Republic's bid for independence, but much work remains. In Al Hillah system, a contractor is seeking a short-term contract with a mercenary company skilled in hot drop insertions or as a quick reaction force unit.
+<br> 
+<br> 
+<br> 
+<br> 
+## LosTech Fever
+Available        : January 3041 to December 3047 <br> 
+Place            : Baliggora <br> 
+Involved parties : Free Rasalhague Republic / MIMIR (employer) VS Morinci Gang/Com Guard (opfor) <br> 
+
+Summary: <br> 
+LosTech Fever takes place in 3040s when a former client offers a contract involving securing a long forgotten mine in Outworlds Alliance. The problem is that mine is occupied by pirates which have uncovered the site's secret - it is SDLF-era weapon depot...
