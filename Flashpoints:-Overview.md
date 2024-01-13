@@ -43,7 +43,7 @@ Place            : Setubal <br>
 Involved parties : Lyran part of Federated Commonwealth (employer) VS Draconis Combine (opfor) <br> 
 
 Summary: <br> 
-The Ronin War ended with the defeat of those who opposed the Free Rashalgue Republic's bid for independence, but much work remains. In Al Hillah system, a contractor is seeking a short-term contract with a mercenary company skilled in hot drop insertions or as a quick reaction force unit.
+On the 16th of April, the Federated Commonwealth invaded the Draconis Combine, plunging the Inner Sphere once again into the throes of war. Yet, for us mercenaries, war means new opportunities. Aiming to keep the DCMS off-balance, the Lyrans are orchestrating mercenary operations in the Alshain and Pesht Military Districts. Although small in size, our company proves ideally suited for operations in the Setubal system...
 <br> 
 <br> 
 <br> 
