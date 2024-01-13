@@ -43,7 +43,7 @@ Place            : Setubal <br>
 Involved parties : Lyran part of Federated Commonwealth (employer) VS Draconis Combine (opfor) <br> 
 
 Summary: <br> 
-On the 16th of April, the Federated Commonwealth invaded the Draconis Combine, plunging the Inner Sphere once again into the throes of war. Yet, for us mercenaries, war means new opportunities. Aiming to keep the DCMS off-balance, the Lyrans are orchestrating mercenary operations in the Alshain and Pesht Military Districts. Although small in size, our company proves ideally suited for operations in the Setubal system...
+On the 16th of April 3039, the Federated Commonwealth invaded the Draconis Combine, plunging the Inner Sphere once again into the throes of war. Yet, for us mercenaries, war means new opportunities. Aiming to keep the DCMS off-balance, the Lyrans are orchestrating mercenary operations in the Alshain and Pesht Military Districts. Although small in size, our company proves ideally suited for operations in the Setubal system...
 <br> 
 <br> 
 <br> 
