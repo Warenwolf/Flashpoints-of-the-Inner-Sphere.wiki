@@ -37,6 +37,17 @@ The Ronin War ended with the defeat of those who opposed the Free Rashalgue Repu
 <br> 
 <br> 
 <br> 
+## War of '39
+Available        : 16th April 3039 to 31st December 3039 <br> 
+Place            : Setubal <br> 
+Involved parties : Lyran part of Federated Commonwealth (employer) VS Draconis Combine (opfor) <br> 
+
+Summary: <br> 
+The Ronin War ended with the defeat of those who opposed the Free Rashalgue Republic's bid for independence, but much work remains. In Al Hillah system, a contractor is seeking a short-term contract with a mercenary company skilled in hot drop insertions or as a quick reaction force unit.
+<br> 
+<br> 
+<br> 
+<br> 
 ## LosTech Fever
 Available        : January 3041 to December 3047 <br> 
 Place            : Baliggora <br> 
