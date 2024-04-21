@@ -55,3 +55,14 @@ Involved parties : Free Rasalhague Republic / MIMIR (employer) VS Morinci Gang/C
 
 Summary: <br> 
 LosTech Fever takes place in 3040s when a former client offers a contract involving securing a long forgotten mine in Outworlds Alliance. The problem is that mine is occupied by pirates which have uncovered the site's secret - it is SDLF-era weapon depot...
+<br> 
+<br> 
+<br> 
+<br> 
+## Legacy of Kerensky 
+Available        : offered via comlink in May/June 3049 <br> 
+Place            : Von Strang's World <br> 
+Involved parties : A Kuritan industrial magnate (employer) VS Unknown (opfor) <br> 
+
+Summary: <br> 
+You are hired by a wealthy Kuritan industrial magnate to rescue his son, who has disappeared somewhere on Von Strang's World. The Barony of Strang has been established by proud decedents of Amaris supporters and see themselves as true heirs of Inner Sphere. If that wasn't enough, there are rumors of marauders with formidable 'Mechs rampaging through the Periphery.
