@@ -25,10 +25,10 @@ Alternative tactics to the one above is to engage the reinforcing lance first (2
 ![image](https://github.com/Warenwolf/Flashpoints-of-the-Inner-Sphere/assets/136007621/addeb7de-0ae1-4268-a9af-de6d7cd3fe82)
 <br>
 In this final mission, you will be deploying in the area marked by the blue rectangle. You will be reinforced by a Rasalhague lance, Draken Lance (Archer, Orion, Shadow Hawk and a Vulcan) with veteran pilots. While keeping them alive is secondary mission (the mission will not fail if they die), keeping them alive as long as possible makes this mission far more easier. It goes without saying that you should deploy your heaviest equipment - you are operating in hot, hilly biome. The mission will be long, so your builds should not rely on reduced armor and ammo for only 6-7 turns.
-<br>
+<br> <br>
 The initial enemy lance, C2IS Lance (Battlemaster, Crusader, Phoenix Hawk and Vulcan 5T), will be quickly reinforced by an enemy quick response lance (Archer, Shadow Hawk, Trebuchet and Rifleman) so your advantage in numbers will quickly disappear. 
 <br>
 As you keep on fighting, additional enemy forces will be deployed - an enemy support lance (2x LRM "Artillery" Stalkers, Warhammer and Ostsol) + Ivanova taking the field in her Atlas. 
-<br>
+<br> <br>
 The positioning in this mission is the difference between a hard won victory with heavily damaged 'Mechs or a routine mission with few tense moments.
 The key here is not to overextend and be aggressive but rather exploit the fact that enemy reinforcements, depending on your tactics will not start with line of sight on your 'Mechs. You should keep your lance on the side of the hill, perhaps fighting on the top of the hill where you started, keeping the hill and terrain between you and the final enemy reinforcements. This will force the enemies to walk towards your position, never being able to use all their 'Mechs to target the individual BattleMechs in your lance. 
