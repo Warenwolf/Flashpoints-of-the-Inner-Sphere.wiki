@@ -13,7 +13,9 @@ Regardless of your choices you will be limited to 350 tons for your next deploym
 <br>
 ### Ronin on the Moon
 ![image](https://github.com/Warenwolf/Flashpoints-of-the-Inner-Sphere/assets/136007621/6360d307-b51a-4c9f-bf1b-5cf1e430310f)
-There are several ways of dealing with this mission. The main difficulty in this mission, beside heating issues and no cover on a lunar biome, is the time to kill - if you follow the objective list, you are supposed to engage with the Ronin Vanguard lance - however soon after attacking them, your flank will be hit by Ronin reinforcing lance, which arrives with two "artillery" Stalkers that will soon start hitting your 'Mechs with powerful LRM barrage. 
+<br>
+There are several ways of dealing with this mission. The main difficulty in this mission, beside heating issues and no cover on a lunar biome, is the time to kill - if you follow the objective list, you are supposed to engage with the Ronin Vanguard lance - however soon after attacking them, your flank will be hit by Ronin reinforcing lance, which arrives with two "artillery" Stalkers that will soon start hitting your 'Mechs with powerful LRM barrage.<br><br> 
 The most straight forward way of dealing with this mission is to have ECM equipped lance which has powerful weapons that can quickly kill Vanguard lance (modified Marauder, Archer, Ostsol and Crusader) while using ECM cover to limit effects of the LRM barrage from the reinforcing lance. At least one of your mechs should be of the fast variant which can draw enemy attention using evasion to stay safe. Vanguard lance is geared towards close combat, with particularly Ronin Marauder being dangerous, having 2x AC/20 equipped. Point being - hold your distance...
+<br>
 <br>
 Alternative tactics to the one above is to engage the reinforcing lance first - compared to Vanguard lance it is range focused and you will be attacking over open area with no cover but Stalkers are thinly armored and can be relatively easily disabled. 
