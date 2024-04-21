@@ -1,4 +1,4 @@
-This should be unnecessary to mention but there will be spoilers ahead. This page is intended for those players who may need a helping hand in completing a mission or two. 
+It should be unnecessary to mention but there will be spoilers ahead. This page is intended for those players who may need a helping hand in completing a mission or two. 
 
 
 
