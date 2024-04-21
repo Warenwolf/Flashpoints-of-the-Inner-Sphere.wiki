@@ -28,7 +28,7 @@ In this final mission, you will be deploying in the area marked by the blue rect
 <br> <br>
 The initial enemy lance, C2IS Lance (Battlemaster, Crusader, Phoenix Hawk and Vulcan 5T), will be quickly reinforced by an enemy quick response lance (Archer, Shadow Hawk, Trebuchet and Rifleman) so your advantage in numbers will quickly disappear. 
 <br>
-As you keep on fighting, additional enemy forces will be deployed - an enemy support lance (2x LRM "Artillery" Stalkers, Warhammer and Ostsol) + Ivanova taking the field in her Atlas. 
+As you keep on fighting, additional enemy forces will be deployed in a final wave - an enemy support lance (2x LRM "Artillery" Stalkers, Warhammer and Ostsol) + Ivanova taking the field in her Atlas. 
 <br> <br>
 The positioning in this mission is the difference between a hard won victory with heavily damaged 'Mechs or a routine mission with few tense moments.
 The key here is not to overextend and be aggressive but rather exploit the fact that enemy reinforcements, depending on your tactics will not start with line of sight on your 'Mechs. You should keep your lance on the side of the hill, perhaps fighting on the top of the hill where you started, keeping the hill and terrain between you and the final enemy reinforcements. This will force the enemies to walk towards your position, never being able to use all their 'Mechs to target the individual BattleMechs in your lance. 
