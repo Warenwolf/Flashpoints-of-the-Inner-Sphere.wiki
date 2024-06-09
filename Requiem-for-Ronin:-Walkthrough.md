@@ -18,9 +18,10 @@ There are several ways of dealing with this mission. The main difficulty in this
 The most straight forward way of dealing with this mission is to have ECM equipped lance which has powerful weapons that can quickly kill Vanguard lance (modified Marauder, Archer, Ostsol and Crusader) while using ECM cover to limit effects of the LRM barrage from the reinforcing lance. At least one of your mechs should be of the fast variant which can draw enemy attention using evasion to stay safe. Vanguard lance is geared towards close combat, with particularly Ronin Marauder being dangerous, having 2x AC/20 equipped. Point being - hold your distance...
 <br>
 <br>
-Alternative tactics to the one above is to engage the reinforcing lance first (2x Stalkers, Marauder and Firestarter). Compared to Vanguard lance it is a range focused lance and you will be attacking over open area with no cover but Stalkers are thinly armored and can be relatively easily disabled. Also here a fast mech, drawing attention of the Ronin lance, using its speed as protection, is very valuable unit.
-<br>
-
+Alternative tactics to the one above is to engage the reinforcing lance first (2x Stalkers, Marauder and Firestarter). Compared to Vanguard lance it is a range focused lance and you will be attacking over open area with no cover but Stalkers are thinly armored and can be relatively easily disabled. This approach too benefits from a fast mech, using its speed as protection while drawing attention of hostile mechs from your slower but more powerful units.
+<br><br>
+Regardless which method you choose note that most enemy mechs have weaknesses (Archer in the brawler configuration is useless over long range, Stalker have armor that is equal to that of a medium mech, etc...) which you as player can exploit. This is also a mission where your mech's will sustain damage. Enemy pilots are veterans so your builds should not rely on reduced armor especially if they are slow <br>Also note that damaging two mech (taking out some or all of their their weapons) can be long term more beneficial than spending turns of your own mechs to kill one hostile mech, which is contradictory to how one plays vanilla missions.
+<br><br>
 ## Death of Ronin
 ![image](https://github.com/Warenwolf/Flashpoints-of-the-Inner-Sphere/assets/136007621/addeb7de-0ae1-4268-a9af-de6d7cd3fe82)
 <br>
